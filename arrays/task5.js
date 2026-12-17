@@ -1,0 +1,1 @@
+const combinedArray = firstArray.concat(secondArray);
